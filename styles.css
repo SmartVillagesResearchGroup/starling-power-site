@@ -668,3 +668,8 @@ img[data-photo].loaded { opacity: 1; }
   .voices-grid { grid-template-columns: 1fr; }
   .voices-photo img { min-height: 0; aspect-ratio: 4 / 3; }
 }
+
+/* ── VIDEO ── */
+.video-wrap { margin-top: 28px; border-radius: 4px; overflow: hidden; background: #000; }
+.video-wrap video { width: 100%; height: auto; display: block; }
+
